@@ -1,7 +1,7 @@
 ---
 title: "On Learning Software Engineering in the Age of GenAI"
 author: "Alberto Gregorio"
-icon: ""
+icon: "🧑🏼‍🎓"
 date: 2026-11-20
 layout: post
 categories: [technology]
