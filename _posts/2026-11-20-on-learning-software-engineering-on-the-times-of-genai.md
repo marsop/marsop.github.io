@@ -9,7 +9,7 @@ tags: [ai, generative-ai, software-engineering, education]
 description: "Why software engineering education should adapt to generative AI rather than disappear because of it."
 summary: "Generative AI changes which software engineering skills are most useful, but it does not eliminate the need to teach the discipline."
 image: null
-published: false
+published: true
 ---
 
 During the last couple of days, I have been attending [Web Summit](https://websummit.com/) in Lisbon. Beyond my general impressions of this and other technology fairs, I had a couple of genuinely interesting conversations about the topic of the hour: AI and its effects on both the economy as a whole and software engineering as a discipline.
