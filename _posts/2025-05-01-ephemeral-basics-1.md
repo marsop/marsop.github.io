@@ -15,7 +15,7 @@ Working with intervals in .NET is not always as easy as one would like. In order
 
 An "interval" is defined as the values between two boundaries. 
 
-For example, let's say that somebody tells you one specific item in a shop costs between $20 and $25. For the sake of simplicity, assume that both 20 and 25 are valid prices as well. You could represent this in a mathematical notation like this $20 \leq x \leq 25$ or alternatively $x \in [20,25]$. 
+For example, let's say that somebody tells you one specific item in a shop costs between $20 and $25. For the sake of simplicity, assume that both 20 and 25 are valid prices as well. You could represent this in a mathematical notation like this \\(20 \leq x \leq 25\\) or alternatively \\(x \in [20,25]\\).
 
 In Ephemeral, the same would be accomplished by creating a *closed* interval.
 
